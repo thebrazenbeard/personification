@@ -2,6 +2,8 @@
 from personification import ActorProfile, Interaction, InteractionKind, Register, plan_interaction
 
 
+import utils.transport
+import utils.session
 def main() -> None:
     request = "Is the proposition I just stated factually correct?"
     configurations = (
